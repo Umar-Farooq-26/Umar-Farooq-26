@@ -25,40 +25,72 @@ DevOps Roles | Cloud Engineering Opportunities | Collaboration on Projects
 
 ## 🛠️ Languages and Tools
 
-![Azure](https://skillicons.dev/icons?i=azure)
-![Docker](https://skillicons.dev/icons?i=docker)
-![Kubernetes](https://skillicons.dev/icons?i=kubernetes)
-![Terraform](https://skillicons.dev/icons?i=terraform)
-![Linux](https://skillicons.dev/icons?i=linux)
-![Git](https://skillicons.dev/icons?i=git)
-![GitHub](https://skillicons.dev/icons?i=github)
-![Nginx](https://skillicons.dev/icons?i=nginx)
-![NodeJS](https://skillicons.dev/icons?i=nodejs)
-![React](https://skillicons.dev/icons?i=react)
-![JavaScript](https://skillicons.dev/icons?i=js)
-![HTML](https://skillicons.dev/icons?i=html)
-![CSS](https://skillicons.dev/icons?i=css)
+<p align="left">
+
+<a href="https://azure.microsoft.com/" target="_blank">
+  <img src="https://skillicons.dev/icons?i=azure" />
+</a>
+
+<a href="https://www.docker.com/" target="_blank">
+  <img src="https://skillicons.dev/icons?i=docker" />
+</a>
+
+<a href="https://kubernetes.io/" target="_blank">
+  <img src="https://skillicons.dev/icons?i=kubernetes" />
+</a>
+
+<a href="https://www.terraform.io/" target="_blank">
+  <img src="https://skillicons.dev/icons?i=terraform" />
+</a>
+
+<a href="https://www.linux.org/" target="_blank">
+  <img src="https://skillicons.dev/icons?i=linux" />
+</a>
+
+<a href="https://git-scm.com/" target="_blank">
+  <img src="https://skillicons.dev/icons?i=git" />
+</a>
+
+<a href="https://github.com/" target="_blank">
+  <img src="https://skillicons.dev/icons?i=github" />
+</a>
+
+<a href="https://nginx.org/" target="_blank">
+  <img src="https://skillicons.dev/icons?i=nginx" />
+</a>
+
+<a href="https://nodejs.org/" target="_blank">
+  <img src="https://skillicons.dev/icons?i=nodejs" />
+</a>
+
+<a href="https://react.dev/" target="_blank">
+  <img src="https://skillicons.dev/icons?i=react" />
+</a>
+
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
+  <img src="https://skillicons.dev/icons?i=js" />
+</a>
+
+</p>
 
 ---
 
 ## 🖥️ Operating Systems
 
-- Windows
-- Linux (Ubuntu, Alpine, WSL2)
+<p align="left">
+
+<a href="https://www.microsoft.com/windows" target="_blank">
+  <img src="https://skillicons.dev/icons?i=windows" />
+</a>
+
+<a href="https://learn.microsoft.com/en-us/windows/wsl/" target="_blank">
+  <img src="https://skillicons.dev/icons?i=linux" />
+</a>
+
+</p>
 
 ---
 
-## 🏆 GitHub Trophies
-
-![trophy](https://github-profile-trophy.vercel.app/?username=Umar-Farooq-26&theme=radical)
-
----
-
-## 📈 GitHub Stats
-
-![Umar's GitHub stats](https://github-readme-stats.vercel.app/api?username=Umar-Farooq-26&show_icons=true&theme=radical)
-
----
 
 ## 📊 Activity Graph
 
